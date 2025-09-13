@@ -1,0 +1,10 @@
+/greeter
+/greeter.exe
+
+*.o
+*.obj
+
+/build/
+/dist/
+
+.DS_Store
